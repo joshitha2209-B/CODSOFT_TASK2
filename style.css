@@ -1,0 +1,55 @@
+body{
+margin:0;
+font-family:Arial, sans-serif;
+}
+
+header{
+background:#333;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+
+.hero{
+text-align:center;
+padding:100px;
+background:#f4f4f4;
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+background:blue;
+color:white;
+cursor:pointer;
+}
+
+.features{
+display:flex;
+justify-content:space-around;
+padding:50px;
+}
+
+.box{
+width:25%;
+padding:20px;
+background:#e6e6e6;
+text-align:center;
+border-radius:10px;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:15px;
+}
